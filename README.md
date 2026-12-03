@@ -2,6 +2,10 @@
 
 # El Baile de los Préstamos: Decomposing Intellectual Borrowings To and From Latin America
 
+## Authors: Pedro Rodrigues, Gabriel Guimarães, Flávio Figueiredo
+## Email: {rodrigues.pedro, gabriel.guimaraes, flaviovdf}@dcc.ufmg.br
+## Github: pedroMendesR ; guimaguima ; flaviovdf
+
 Repository regarding the paper published in the 2nd Latin American Music Information Retrieval (LAMIR) workshop.
 
 In order to reproduce our results we organize this repo in two parts: (A) steps [1,2,3] guide you to reproduce the dataset collection we did and run the string matching threshold decision analysis; (B) if you are only interested in the final data and analysis, follow the step [4], the `/data` folder already contains the pre-processed data ready for analysis.
